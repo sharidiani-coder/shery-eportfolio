@@ -1841,3 +1841,13 @@ button {
     font-size: 1.5rem;
   }
 }
+#evidence {
+    padding-left: 6%;
+    padding-right: 6%;
+}
+
+#evidence .section-heading,
+#evidence .chapter-heading {
+    margin-left: 0;
+    margin-right: 0;
+}
